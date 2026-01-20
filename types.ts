@@ -5,7 +5,8 @@ export interface Project {
   description: string;
   techStack: string[];
   imageUrl: string;
-  link?: string;
+  githubUrl?: string;
+  liveUrl?: string;
   category: 'frontend' | 'backend' | 'fullstack';
 }
 
