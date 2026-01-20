@@ -1,4 +1,3 @@
-
 import React, { useState, useEffect } from 'react';
 import Navbar from './components/Navbar';
 import Hero from './components/Hero';
@@ -8,6 +7,7 @@ import Experience from './components/Experience';
 import Contact from './components/Contact';
 import AIChat from './components/AIChat';
 import SEO from './components/SEO';
+import CustomCursor from './components/CustomCursor';
 
 const App: React.FC = () => {
   const [isChatOpen, setIsChatOpen] = useState(false);
@@ -28,6 +28,9 @@ const App: React.FC = () => {
 
   return (
     <div className={`min-h-screen transition-colors duration-500 ${theme === 'dark' ? 'bg-[#020617] text-slate-50' : 'bg-slate-50 text-slate-900'} relative selection:bg-cyan-500/30`}>
+      {/* Custom Mouse Cursor */}
+      <CustomCursor theme={theme} />
+      
       {/* Dynamic Metadata and SEO management */}
       <SEO />
 
